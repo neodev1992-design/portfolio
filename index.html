@@ -4,12 +4,116 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Marcelo's front-end developer portfolio.">
   <title>Marcelo | Front-End Developer</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hi, I'm Marcelo!</h1>
-  <p>Front-End Developer based in Montevideo, Uruguay.</p>
-  <h2>My Projects</h2>
-  <p>Coming soon...</p>
+
+  <header>
+    <nav class="container">
+      <div class="logo">Marcelo.</div>
+      <div>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="eyebrow">Front-End Developer · Uruguay</div>
+      <h1>Hi, I'm Marcelo.<br> I build digital experiences.</h1>
+      <p>
+        Web developer based in Montevideo, Uruguay.
+        I create responsive, functional and user-friendly
+        websites and web applications.
+      </p>
+      <a href="#projects" class="button">Explore my work</a>
+    </section>
+
+    <section class="container" id="projects">
+      <h2>Featured Projects</h2>
+
+      <div class="projects">
+        <article class="project-card">
+          <h3>SaludYa</h3>
+          <p class="tags">HTML · CSS · JavaScript · Node.js</p>
+          <p>
+            Healthcare platform featuring a medical
+            examinations catalog, shopping cart and
+            online payment integration.
+          </p>
+          <a href="https://saludya.cl/" target="_blank" rel="noopener noreferrer">
+            View project →
+          </a>
+        </article>
+
+        <article class="project-card">
+          <h3>A Querenciada</h3>
+          <p class="tags">WordPress · WooCommerce · CSS</p>
+          <p>
+            E-commerce website featuring product
+            categories, product variations and
+            a responsive shopping experience.
+          </p>
+          <p>Client project · Live website link coming soon</p>
+        </article>
+
+        <article class="project-card">
+          <h3>Omio</h3>
+          <p class="tags">Shopify · E-commerce</p>
+          <p>
+            E-commerce migration to Shopify,
+            including storefront setup and
+            domain configuration.
+          </p>
+          <a href="https://omio.uy/" target="_blank" rel="noopener noreferrer">
+            View project →
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="container" id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills">
+        <span class="skill">HTML5</span>
+        <span class="skill">CSS3</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">Responsive Design</span>
+        <span class="skill">Node.js</span>
+        <span class="skill">Express</span>
+        <span class="skill">WordPress</span>
+        <span class="skill">WooCommerce</span>
+        <span class="skill">Shopify</span>
+      </div>
+    </section>
+
+    <section class="container about" id="about">
+      <h2>About Me</h2>
+      <p>
+        I'm Marcelo, a web developer based in Uruguay.
+        Through my freelance business, MontevideoCode,
+        I've worked on real-world websites, e-commerce
+        platforms and custom web solutions.
+      </p>
+      <p>
+        I enjoy solving problems, improving user
+        experiences and continuously learning
+        new technologies.
+      </p>
+      <a href="https://github.com/neodev1992-design"
+         class="button" target="_blank" rel="noopener noreferrer">
+        Visit my GitHub
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Marcelo · Built with HTML & CSS</p>
+  </footer>
+
 </body>
 </html>
