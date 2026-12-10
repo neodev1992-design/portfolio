@@ -175,3 +175,49 @@ footer {
     margin: 0 8px;
   }
 }
+
+
+/* Portfolio project images */
+
+.project-card {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  object-position: top;
+  border-bottom: 1px solid #28354c;
+}
+
+.project-content {
+  padding: 24px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-content h3 {
+  font-size: 21px;
+  margin: 0 0 8px;
+}
+
+.project-content p {
+  margin: 8px 0;
+}
+
+.project-content a {
+  margin-top: auto;
+  padding-top: 18px;
+  font-weight: 600;
+}
+
+.project-card:hover img {
+  filter: brightness(1.08);
+}
+
